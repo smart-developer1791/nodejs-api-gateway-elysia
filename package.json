@@ -1,0 +1,25 @@
+{
+  "name": "nodejs-api-gateway-elysia",
+  "version": "1.0.0",
+  "description": "Lightweight, high-performance API Gateway with Elysia.js and Tailwind CSS for rapid prototyping and production-ready setups",
+  "type": "module",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node server.ts"
+  },
+  "keywords": ["nodejs", "typescript", "elysia", "tailwindcss", "api-gateway", "reverse-proxy", "rate-limiting", "dashboard", "web-server", "spa"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@elysiajs/html": "^1.4.0",
+    "@elysiajs/node": "^1.4.2",
+    "elysia": "^1.4.19"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
